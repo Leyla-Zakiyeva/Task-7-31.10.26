@@ -1,0 +1,81 @@
+//task1
+import java.util.ArrayList;
+import java.util.Scanner;
+
+public class Main {
+    public static void main(String[] args) {
+        Scanner scanner = new Scanner(System.in);
+        ArrayList<String> students = new ArrayList<>();
+        students.add("Leyla");
+        students.add("Eska");
+        students.add("Shefige");
+        students.add("EskaninQonsusu");
+        students.add("EskaninBacisi");
+
+        System.out.print("Enter a number (0-4): ");
+        int number = scanner.nextInt();
+        try {
+                System.out.println(students.get(number));
+        }
+        catch (IndexOutOfBoundsException e){
+            System.out.println("No such index. Please enter a number betweeen 0 and 4.");
+        }
+
+        scanner.close();
+        }
+    }
+
+//task2
+import java.util.ArrayList;
+import java.util.InputMismatchException;
+public class task2 {
+    public static void main(String[] args){
+        
+      String[] data = {"12","7","abc","20","3.5","9"};
+      ArrayList<Integer> el = new ArrayList<>();
+      int sum = 0;
+      int num = 0;
+      for (int i=0; i<data.length;i++) {
+          String ch = data[i];
+          try{
+              el.add(Integer.parseInt(ch));
+              sum+=Integer.parseInt(ch);
+              num++;
+          }
+          catch (NumberFormatException e){
+              System.out.println("Skipped: "+ ch);
+          }
+      }
+        System.out.println("List: "+ el);
+        System.out.println("Sum: " + sum);
+        System.out.println("Average: " + sum/num);
+    }
+}
+
+
+//task3
+import java.util.HashMap;
+import java.util.Scanner;
+public class task3 {
+    public static void main(String[] args){
+        Scanner scanner = new Scanner(System.in);
+        HashMap<String, String> contacts = new HashMap<>();
+        contacts.put("Leyla","12345678");
+        contacts.put("Shefige", "123456789");
+        contacts.put("Eska", "2345678");
+        contacts.put("Lamaka","1234567890-09876");
+        
+        
+        
+        scanner.close();
+    }
+    public static void findPhone(String name){
+        try{
+            return contacts ;
+        }
+        catch (IllegalArgumentException){
+            System.out.println("Contact not found");
+        }
+    }
+   
+}
